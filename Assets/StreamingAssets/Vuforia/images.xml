@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="google" size="0.130000 0.085670" />
+    <ImageTarget name="linux" size="0.130000 0.154394" />
+  </Tracking>
+</QCARConfig>
